@@ -1,0 +1,26 @@
+{
+	"name": "@soljourners/better-auth-couchmouse",
+	"version": "0.0.0",
+	"private": true,
+	"engines": {
+		"bun": ">=1.4.3"
+	},
+	"type": "module",
+	"exports": "./src/index.ts",
+	"scripts": {
+		"test": "bun test ./test/selector.test.ts",
+		"test:official": "bun --bun vitest run --config vitest.config.ts",
+		"test:reliability": "bun test ./test/*.reliability.test.ts",
+		"test:integration": "bun test ./test/*.integration.test.ts"
+	},
+	"dependencies": {
+		"@logtape/logtape": "^2.4.3",
+		"couch-mouse": "workspace:*"
+	},
+	"peerDependencies": {
+		"better-auth": "^1.7.30"
+	},
+	"devDependencies": {
+		"@better-auth/test-utils": "1.7.30"
+	}
+}

@@ -1,0 +1,19 @@
+{
+	"name": "couch-mouse",
+	"version": "0.0.0",
+	"private": true,
+	"engines": {
+		"bun": ">=1.4.3"
+	},
+	"type": "module",
+	"exports": "./src/index.ts",
+	"scripts": {
+		"test": "bun test ./test/connection.test.ts ./test/db.test.ts ./test/views.test.ts ./test/documents.test.ts",
+		"test:integration": "bun test ./test/*.integration.test.ts",
+		"test:reliability": "bun test ./test/*.reliability.test.ts"
+	},
+	"dependencies": {
+		"@logtape/logtape": "^2.4.3",
+		"acorn": "^8.19.2"
+	}
+}
